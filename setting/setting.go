@@ -17,6 +17,8 @@ var Conf = new(AppConfig)
 // setting 统一管理配置结构体
 // dao数据库配置logic业务配置main服务配置
 type AppConfig struct {
+
+
 	Name            string `mapstructure:"name"`
 	Mode            string `mapstructure:"mode"`
 	Version         string `mapstructure:"version"`
